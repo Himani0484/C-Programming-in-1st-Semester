@@ -1,0 +1,21 @@
+/*Function to check prime number*/
+#include<stdio.h>
+int main() {
+
+int n;
+    printf("enter the number: ");
+    scanf("%d", &n);
+    printf("Prime numbers are: ");
+    for(int i = 2;i<n;i++) {
+        int prime = 0;
+        for(int j = 2;j<i;j++) {
+        if(i%j == 0) {
+            prime = 1;
+            break;
+        }
+        }
+        if(prime == 0) {
+            printf("%d ", i);
+        }   
+}
+}
